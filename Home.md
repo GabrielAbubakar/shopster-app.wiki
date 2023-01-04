@@ -42,20 +42,20 @@ You can start editing the page by modifying `pages/index.js`. The page auto-upda
 
 ## Styling
 
-Styling for the application is powered by the styled components library and is written in javascript files in the /components/styled directory. Files containing styles for the application are prefixed with '.styled.js' for easier recognition. The configuration for writing media queries is contained in 'mediaqueries.js' which are exported and then imported to the relavant style files for responsive design.
+Styling for the application is powered by the styled-components library and is written in javascript files in the /components/styled directory. Files containing styles for the application are prefixed with '.styled.js' for easier recognition. The configuration for writing media queries is contained in 'mediaqueries.js' which are exported and then imported to the relevant style files for responsive design.
 
 
 ## New Learnings
 
-There were various new tools I learned in the development of this application and are listed such:
-- Deeper understanding of the SSG, SSR and ISG concepts and capabilities of the Nextjs framework. 
+There were various new tools I learned in the development of this application which are listed:
+- A deeper understanding of the SSG, SSR, and ISG concepts and capabilities of the Nextjs framework. 
 - Utilizing Redux and Redux for complex and immutable state management in applications.
 - The protocols for the consumption of GraphQL APIs
 
 
 ## Testing
 
-Testing was setup for this project using the structure found at [this article:](https://blog.jarrodwatts.com/how-to-set-up-nextjs-with-jest-react-testing-library-and-playwright)
+Testing was set up for this project using the structure found at [this article:](https://blog.jarrodwatts.com/how-to-set-up-nextjs-with-jest-react-testing-library-and-playwright)
 
 
 ## License
